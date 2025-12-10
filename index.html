@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Chiến dịch gây quỹ 'Nuôi Thảo': Cần 100 củ để đi chữa lành và tiêu xài. Đây không phải từ thiện, xin tiền công khai. Ai có lòng thì donate!">
+    <meta name="author" content="THẢO">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="💸 HÔ HÀO QUYÊN GÓP QUỸ NUÔI Thảo ">
+    <meta property="og:description" content="Đang cần 100.000.000 VNĐ để đi du lịch và hưởng thụ. Cam kết sao kê (nếu thích).">
+    <meta property="og:image" content="https://sf-static.upanhlaylink.com/img/image_20251208f6e4dd9bad31c854cac47166e3edfd7d.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="💸 HÔ HÀO QUYÊN GÓP QUỸ NUÔI THẢO">
+    <meta name="twitter:description" content="Đang cần 100 triệu để hưởng thụ cuộc sống. Không lòng vòng, xin thẳng!">
+    <meta name="twitter:image" content="https://sf-static.upanhlaylink.com/img/image_20251208f2bca1a43dd86c58137e80e546dab5e2.jpg">
+    <title>HÔ HÀO QUYÊN GÓP QUỸ NUÔI THẢO</title>
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        body {
+            background-color: #2c2c2c; /* Màu nền tối để làm nổi bật tờ giấy */
+            font-family: 'Courier Prime', monospace;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Tờ giấy */
+        .paper {
+            background-color: #fdfbf7;
+            background-image: url("https://www.transparenttextures.com/patterns/cream-paper.png"); /* Texture giấy */
+            width: 100%;
+            max-width: 500px;
+            padding: 40px 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            position: relative;
+            transform: rotate(-1deg); /* Xoay nhẹ cho tự nhiên */
+        }
+
+        /* Hiệu ứng miếng băng dính dán ở trên */
+        .tape {
+            background-color: rgba(255, 255, 255, 0.4);
+            box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+            width: 130px;
+            height: 35px;
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%) rotate(2deg);
+            border-left: 1px dashed rgba(0,0,0,0.1);
+            border-right: 1px dashed rgba(0,0,0,0.1);
+            backdrop-filter: blur(2px);
+        }
+
+        .headline {
+            font-family: 'Playfair Display', serif;
+            font-size: 32px;
+            font-weight: 900;
+            text-align: center;
+            text-transform: uppercase;
+            border-bottom: 3px double #333;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .sub-headline {
+            text-align: center;
+            font-style: italic;
+            color: #555;
+            font-size: 14px;
+            margin-top: -10px;
+            margin-bottom: 30px;
+        }
+
+        .content-text {
+            font-size: 16px;
+            line-height: 1.6;
+            text-align: justify;
+            margin-bottom: 20px;
+        }
+
+        .highlight-money {
+            font-weight: bold;
+            font-size: 22px;
+            background-color: #ffff00; /* Bút nhớ dòng màu vàng */
+            padding: 0 5px;
+        }
+
+        /* Khung lưu ý (đóng dấu) */
+        .stamp-box {
+            border: 2px solid #d93025;
+            color: #d93025;
+            padding: 15px;
+            margin: 25px 0;
+            position: relative;
+            transform: rotate(1deg);
+            border-radius: 4px;
+        }
+
+        .stamp-box h3 {
+            margin: 0 0 5px 0;
+            text-transform: uppercase;
+            font-size: 18px;
+            text-decoration: underline;
+        }
+
+        /* Phần QR và Bank giống phiếu coupon */
+        .coupon {
+            border: 2px dashed #333;
+            padding: 20px;
+            text-align: center;
+            background: #fff;
+            margin-top: 20px;
+        }
+
+        .qr-img {
+            width: 200px;
+            height: 200px;
+            object-fit: contain;
+            filter: sepia(20%) contrast(110%); /* Chỉnh màu ảnh cho cũ cũ */
+            margin-bottom: 10px;
+        }
+
+        .bank-info {
+            font-size: 18px;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        .copy-btn {
+            background: #333;
+            color: #fff;
+            border: none;
+            font-family: 'Courier Prime', monospace;
+            padding: 10px 20px;
+            cursor: pointer;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin-top: 10px;
+        }
+
+        .copy-btn:hover {
+            background: #555;
+        }
+
+        .signature {
+            margin-top: 30px;
+            text-align: right;
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 20px;
+        }
+
+        /* Toast thông báo */
+        #toast {
+            visibility: hidden;
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-family: 'Courier Prime', monospace;
+            border-radius: 5px;
+            z-index: 10;
+        }
+        #toast.show { visibility: visible; animation: fadein 0.5s, fadeout 0.5s 2.5s; }
+        @keyframes fadein { from {bottom: 0; opacity: 0;} to {bottom: 30px; opacity: 1;} }
+        @keyframes fadeout { from {bottom: 30px; opacity: 1;} to {bottom: 0; opacity: 0;} }
+
+    </style>
+</head>
+<body>
+
+    <div class="paper">
+        <div class="tape"></div>
+
+        <div class="headline">Quỹ Nuôi THẢO</div>
+        <div class="sub-headline">V/v: Cần tiền đi du lịch và tiêu sài</div>
+
+        <div class="content-text">
+        <center><h2>Mình đang cần</h2> </center>
+            <center><span class="highlight-money">100.000.000 VNĐ</span></center>
+            <center>(Một trăm triệu đồng chẵn)</center>
+            <br>
+            <strong>Mục đích sử dụng:</strong> Để tiêu xài cá nhân, hưởng thụ cuộc sống hoặc đi du lịch chữa lành tâm hồn (hoặc làm gì tùy thích).
+        </div>
+
+        <div class="stamp-box">
+            <h3><i class="fas fa-exclamation-triangle"></i> MÌNH NÓI RÕ LUÔN</h3>
+            <p style="font-size: 14px; margin: 0;">
+                Đây <strong>KHÔNG PHẢI</strong> là từ thiện.
+                Mình xin cho cá nhân Mình. Tiền vào túi Mình là quyền của Mình.
+                Cam kết: <span style="text-decoration: underline;">Sao kê rõ ràng</span> (nếu thích).
+                Ai có ít cho ít, có nhiều cho nhiều, 10k cũng nhận!Ai ủng hộ mình sẽ không quên.
+            </p>
+        </div>
+
+        <div class="coupon">
+            <div style="font-size: 12px; margin-bottom: 10px; text-transform: uppercase;">---- Quét tại đây để chuyển khoản ----</div>
+            
+            <img src="z7310287876097_2fc0a383dee0f3cfd28fc120a9e7375e.jpg" alt="QR Code" class="qr-img">
+            
+            <div class="bank-info">
+                MB BANK<br>
+                <span id="stk" style="font-size: 24px; border-bottom: 2px solid #333;">0898721004</span>
+            </div>
+            
+            <button class="copy-btn" onclick="copyStk()">
+                <i class="fas fa-cut"></i> COPY SỐ TÀI KHOẢN
+            </button>
+        </div>
+
+        <div class="signature">
+            <p>Trân trọng!,</p>
+            <p style="font-weight: bold;">THU THẢO</p>
+        </div>
+    </div>
+
+    <div id="toast">Đã chép STK vào bộ nhớ tạm!</div>
+
+    <script>
+        function copyStk() {
+            var copyText = document.getElementById("stk").innerText;
+            navigator.clipboard.writeText(copyText).then(() => {
+                var x = document.getElementById("toast");
+                x.className = "show";
+                setTimeout(function(){ x.className = x.className.replace("show", ""); }, 3000);
+            });
+        }
+    </script>
+
+</body>
+</html>
